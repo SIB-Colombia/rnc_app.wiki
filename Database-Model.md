@@ -8,4 +8,6 @@ The database has 22 tables, the most important are:
 * **Entidad:** This table has the entity data, this can be an institution or a natural person. It depends who is the collection's owner.
 * **Registros:** It's an important table that saves the main information about the collection like the entity code and the collection number, these information are unique.
 * **Registros_update:** This table saves the information about each register's collection, a register can be new or upgraded but never it's eliminated.
-* **Dilegenciadores:** This table saves the information about the people who creates a new register.
+* **Dilegenciadores:** This table saves the information about the people who creates a new register or a new entity.
+* **Contactos:** This table saves the information about the collection's contact.
+* **Archivos:** This table saves the information about the register's files that have been attached to the form.
