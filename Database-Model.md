@@ -5,6 +5,7 @@
 The database has 22 tables, the most important are:
 
 * **Usuario:** This table saves the user data like username, password, email and role (admin or entity).
-* **Entidad:** This table has the entity data, this can be an institution or a natural person. It depends who is the colection's owner.
-* **Registros:** It's an important table that saves the main information about the colection like the entity code and the colection number, these information are unique.
-* **Registros_update:** This table saves the information about each register's colection, a register can be new or upgraded but never it's eliminated.
+* **Entidad:** This table has the entity data, this can be an institution or a natural person. It depends who is the collection's owner.
+* **Registros:** It's an important table that saves the main information about the collection like the entity code and the collection number, these information are unique.
+* **Registros_update:** This table saves the information about each register's collection, a register can be new or upgraded but never it's eliminated.
+* **Dilegenciadores:** This table saves the information about the people who creates a new register.
