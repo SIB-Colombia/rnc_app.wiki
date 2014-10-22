@@ -11,3 +11,6 @@ The database has 22 tables, the most important are:
 * **Dilegenciadores:** This table saves the information about the people who creates a new register or a new entity.
 * **Contactos:** This table saves the information about the collection's contact.
 * **Archivos:** This table saves the information about the register's files that have been attached to the form.
+* **Composicion_general:** This table saves the taxonomic information of the register.
+* **Tamano_coleccion:** This table saves the information about the collection's types of preservation.
+* **Tipos_en_coleccion:** This table saves the information about the types in the collection and the information about the Biological groups of the collection.
