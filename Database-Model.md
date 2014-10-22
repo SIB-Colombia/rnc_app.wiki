@@ -15,3 +15,5 @@ The database has 22 tables, the most important are:
 * **Tamano_coleccion:** This table saves the information about the collection's types of preservation.
 * **Tipos_en_coleccion:** This table saves the information about the types in the collection and the information about the Biological groups of the collection.
 * **Certificados:** This table saves the collection's certificate, this certificate is created when the register form is approved for the admin user.
+* **Pqrs:** This table saves the user's requests and the admin user answer for each request.
+* **Visitas:** This table saves the information about the visits that the institute makes in each entity.
