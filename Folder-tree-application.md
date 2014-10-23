@@ -9,4 +9,4 @@ The app has been developed on Framework Yii and the folder structure is like the
   * **Components:** This folder saves the Component's files, for example some plugins that the App needs to work.
   * **Config:** Inside the folder is located the configuration file **main.php**, where the app's parameter are configurated.
   * **Controllers:** This folder saves all the controller application files. The controller manage the actions over the application and manage the interaction with the Models.
-  * **Extensions:** 
+  * **Extensions:** This folder saves the plugins to use in the App.
