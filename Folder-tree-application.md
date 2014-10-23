@@ -5,4 +5,6 @@ The app has been developed on Framework Yii and the folder structure is like the
 * **Assets:** The folder's content is generated automatic by the framework Yii and his function is to render the css styles.
 * **Db:** The folder's contents are the database backup files.
 * **Js:** This folder is only used by the framework Yii.
-* **Protected:** 
+* **Protected:** This is the most important folder where is located all the application core. The content is composed by:
+  * **Components:** This folder saves the Component's files, for example some plugins that the App needs to work.
+  * **Config:** Inside the folder is located the configuration file **main.php**, where the app's parameter are configurated.
