@@ -11,4 +11,4 @@ The app has been developed on Framework Yii and the folder structure is like the
   * **Controllers:** This folder saves all the controller application files. The controller manage the actions over the application and manage the interaction with the Models.
   * **Extensions:** This folder saves the plugins to use in the App.
   * **Models:** This folder contents the App's Model files.
-  * **Views:**
+  * **Views:** This folder 
