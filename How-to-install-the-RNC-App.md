@@ -1,2 +1,2 @@
-## Clone the App
+## Clone the repository
 
