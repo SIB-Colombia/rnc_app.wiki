@@ -11,4 +11,5 @@ Then you need to create the database on your server, you can use the next code:
 `[user@localhost /]$ create database rnc_db;`
 
 `[user@localhost /]$ use rnc_db;`
+
 `[user@localhost /]$ source [ruta]/rnc_db_backup.sql;`
