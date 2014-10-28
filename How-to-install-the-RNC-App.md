@@ -13,3 +13,5 @@ Then you need to create the database on your server, you can use the next code:
 `[user@localhost /]$ use rnc_db;`
 
 `[user@localhost /]$ source [ruta]/rnc_db_backup.sql;`
+
+If you prefer import the database with PhpMyAdmin is possible only if the backup file weight is less 40 MB.
