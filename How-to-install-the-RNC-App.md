@@ -4,5 +4,11 @@ The first step that you have to do is create the database on the server or on yo
 
 `[user@localhost /]$ mysqldump -h localhost -u user_bd -p rnc_db > rnc_db_backup.sql`
 
+Then you need to create the database on your server, you can use the next code:
 
+`[user@localhost /]$ mysql -h localhost -u user -p`
 
+`[user@localhost /]$ create database rnc_db;`
+
+`[user@localhost /]$ use rnc_db;`
+`[user@localhost /]$ source [ruta]/rnc_db_backup.sql;`
