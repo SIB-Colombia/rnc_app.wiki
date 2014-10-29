@@ -22,4 +22,4 @@ The second step is to clone the repository and put the files on the server. You 
 
 `sudo git clone https://github.com/SIB-Colombia/tnc_app.git`
 
-Or you can do it directly on the Github web page.
+Or you can do it directly on the Github web page. Now you have to put the files in the root of the server, but before you should verify that the folder _"Framework"_ are located in the root.
