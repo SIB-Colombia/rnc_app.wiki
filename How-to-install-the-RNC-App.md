@@ -15,3 +15,11 @@ Then you need to create the database on your server, you can use the next code:
 `[user@localhost /]$ source [ruta]/rnc_db_backup.sql;`
 
 If you prefer import the database with PhpMyAdmin is possible only if the backup file weight is less 40 MB.
+
+## Clone the repository
+
+The second step is to clone the repository and put the files on the server. You can clone the repository with the line:
+
+`sudo git clone https://github.com/SIB-Colombia/tnc_app.git`
+
+Or you can do it directly on the Github web page.
