@@ -22,4 +22,14 @@ The second step is to clone the repository and put the files on the server. You 
 
 `sudo git clone https://github.com/SIB-Colombia/tnc_app.git`
 
-Or you can do it directly on the Github web page. Now you have to put the files in the root of the server, but before you should verify that the folder _"Framework"_ are located in the root.
+Or you can do it directly on the Github web page. Now you have to put the files in the root of the server, but before you should verify that the folder _"Framework"_ are located in the root, all the Yii Apps needs this folder to work.
+
+The folder root should looks like this:
+
+> [user@localhost www]$ ls -l 
+
+> total 2
+
+> drwxr-xr-x 19 user user 4090 Feb 8  2014 framework
+
+> drwxr-xr-x 6  user user 4090 Feb 8  2014 rnc_app
