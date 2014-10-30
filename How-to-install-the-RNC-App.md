@@ -33,3 +33,9 @@ The folder root should looks like this:
 > drwxr-xr-x 19 user user 4090 Feb 8  2014 framework
 
 > drwxr-xr-x 6  user user 4090 Feb 8  2014 rnc_app
+
+## RNC App Configuration
+
+The configuration file is located in the folder _Config_ with the name _main.php_:
+
+`[user@localhost rnc_app]$ cd protected/config`
