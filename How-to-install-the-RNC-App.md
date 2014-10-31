@@ -82,4 +82,7 @@ You need to check the mail parameters too, because these information is necessar
 
 > ),
 
+> 'viewPath' => 'application.views.mail',
+
 > ),
+
