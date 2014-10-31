@@ -57,3 +57,29 @@ Inside the file you need to check the database parameters:
 >    'enableParamLogging'=>true,
 
 > )
+
+You need to check the mail parameters too, because these information is necessary for the system can send the mails:
+
+> 'components' => array(
+
+> 'mail' => array(
+
+> 'class' => 'ext.yii-mail.YiiMail',
+
+> 'transportType' => 'smtp',
+
+> 'transportOptions' => array(
+
+> 'host' => 'smtp.dominio.com',
+
+> 'username'=>'user@dominio.com',
+
+> 'password'=>'xxxxx',
+
+> 'port'=>'465',
+
+> 'encryption' => 'ssl'
+
+> ),
+
+> ),
