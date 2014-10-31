@@ -39,3 +39,21 @@ The folder root should looks like this:
 The configuration file is located in the folder _Config_ with the name _main.php_:
 
 `[user@localhost rnc_app]$ cd protected/config`
+
+Inside the file you need to check the database parameters:
+
+> 'db' => array(
+
+>    'connectionString' => 'mysql:host=localhost;port=3306;dbname=rnc_db',
+
+>    'username' => 'user',
+
+>    'password' => 'xxxx',
+
+>    'charset' => 'utf8',
+
+>    'enableProfiling'=>true,
+
+>    'enableParamLogging'=>true,
+
+> )
