@@ -4,5 +4,40 @@ The RNC App has some libraries for support some functions like Mail system, crea
 
 ### Yii-Mail
 
-This library is used to send notification's mails and you can create mail templates for common mails. First you need configurate the parameters in the _main.php_ file:
+This library is used to send notification's mails and you can create mail templates for common mails. First you need configurate the parameters in the _main.php_ file in the Components section:
 
+> 'components'=>array(
+
+> 'mail' => array(
+
+> 'class' => 'ext.yii-mail.YiiMail',
+
+> 'transportType' => 'smtp',
+
+> 'transportOptions' => array(
+
+> 'host' => 'smtp.dominio.com',
+
+> 'username'=>'user@dominio.com',
+
+> 'password'=>'xxxx',
+
+> 'port'=>'465',
+
+> 'encryption' => 'ssl'
+
+> ),
+
+> 'viewPath' => 'application.views.mail',
+
+> ),
+
+An example to use the library in a controller functions: 
+
+* First you need to create a Model with the message structure:
+
+`$msg = new Massage();`
+
+`$msg->setTitle("Transaction Successful");`
+
+`$msg->setMassage("This is a message example.");`
