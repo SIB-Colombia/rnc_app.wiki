@@ -41,3 +41,8 @@ An example to use the library in a controller functions:
 `$msg->setTitle("Transaction Successful");`
 
 `$msg->setMassage("This is a message example.");`
+
+* Then you need to create an array with the emails:
+
+`$mails = array(0 => $model->email,1 => 'user@dominio.com');`
+
