@@ -34,15 +34,13 @@ This library is used to send notification's mails and you can create mail templa
 
 An example to use the library in a controller functions: 
 
-* First you need to create a Model with the message structure:
-
-`$msg = new Massage();`
-
-`$msg->setTitle("Transaction Successful");`
-
-`$msg->setMassage("This is a message example.");`
-
-* Then you need to create an array with the emails:
+* First you need to create an array with the emails:
 
 `$mails = array(0 => $model->email,1 => 'user@dominio.com');`
+
+* Then you need to create an array with the model who has the information:
+
+`$params = array('data' => $model);`
+
+* You need to create a file with the mail template inside the _views/mail_ folder, for example:
 
