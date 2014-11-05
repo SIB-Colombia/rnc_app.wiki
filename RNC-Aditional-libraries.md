@@ -108,3 +108,10 @@ With this library you can create Excel files in PHP. The RNC App uses this libra
 
 `$objPhpExcel->setActiveSheetIndex(0) -> setCellValue("A2", $value);`
 
+* Then you need to change the headers:
+
+`header('Content-Type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet');`
+
+`header('Content-Disposition: attachment;filename="ReporteRnc.xlsx"');`
+
+`header('Cache-control: max-age=1');`
