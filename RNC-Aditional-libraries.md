@@ -44,3 +44,28 @@ An example to use the library in a controller functions:
 
 * You need to create a file with the mail template inside the _views/mail_ folder, for example:
 
+`[user@localhost views]$ cd mail`
+
+`[user@localhost mail]$ ls`
+
+`viewMail.php`
+
+* Now you can create a Masssage with the library:
+
+`$message = new YiiMailMessage;`
+
+`$message->view	= "viewMail";`
+
+`$message->subject = 'Confirmation mail '.$model->name.'- RNC App';`
+
+`$message->from	= 'app@dominio.com';`
+
+`$message->setBody($params,'text/html');`
+
+`$message->setTo($mails);`
+
+* After you have the Message model you can send the email with:
+
+`Yii::app()->mail->send($message);`
+
+For more information you can see [YiiMail Extension](http://www.yiiframework.com/wiki/468/send-mail-using-yiimail-extension/)
