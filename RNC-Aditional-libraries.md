@@ -115,3 +115,11 @@ With this library you can create Excel files in PHP. The RNC App uses this libra
 `header('Content-Disposition: attachment;filename="ReporteRnc.xlsx"');`
 
 `header('Cache-control: max-age=1');`
+
+* The last step is to create an object writer and save the file:
+
+`$objWriter = PHPExcel_IOFactory::createWriter($objPhpExcel, 'Excel2007');`
+
+`$objWriter->save("Path".DIRECTORY_SEPARATOR."ReportFile.xlsx");`
+
+For more information visit [PHPExcel ](https://github.com/PHPOffice/PHPExcel)
