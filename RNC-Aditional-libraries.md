@@ -82,3 +82,29 @@ With this library you can create Excel files in PHP. The RNC App uses this libra
 
 `include($phpExcelPath . DIRECTORY_SEPARATOR . 'PHPExcel.php');`
 
+* Now you have to create an object of PHPExcel:
+
+`$objPhpExcel = new PHPExcel();`
+
+* Now you have to give the control to Yii:
+
+`spl_autoload_register(array('YiiBase','autoload'));`
+
+* Then you have to change the PhpExcel parameters:
+
+`$objPhpExcel->getProperties()->setCreator("Entity Example")`
+
+`->setTitle("File Title")`
+
+`->setSubject("Subject Message")`
+
+`->setDescription("File Description");`
+
+* Now you can change the name of the sheet:
+
+`$objPhpExcel->getActiveSheet()->setTitle('Reporte RNC');`
+
+* With the next code you can put some value in a Cell:
+
+`$objPhpExcel->setActiveSheetIndex(0) -> setCellValue("A2", $value);`
+
