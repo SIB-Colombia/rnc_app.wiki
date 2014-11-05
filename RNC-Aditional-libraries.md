@@ -72,4 +72,13 @@ For more information you can see [YiiMail Extension](http://www.yiiframework.com
 
 ### PHPExcel
 
-With this library you can create Excel files in PHP. The RNC App uses this library to create a report file with the colections information.
+With this library you can create Excel files in PHP. The RNC App uses this library to create a report file with the collections information. The aplication uses the library in controller's functions:
+
+* First you need to include the library in the function:
+
+`$phpExcelPath = Yii::getPathOfAlias('ext.phpexcel.Classes');`
+
+`spl_autoload_unregister(array('YiiBase','autoload'));`
+
+`include($phpExcelPath . DIRECTORY_SEPARATOR . 'PHPExcel.php');`
+
