@@ -69,3 +69,7 @@ An example to use the library in a controller functions:
 `Yii::app()->mail->send($message);`
 
 For more information you can see [YiiMail Extension](http://www.yiiframework.com/wiki/468/send-mail-using-yiimail-extension/)
+
+### PHPExcel
+
+With this library you can create Excel files in PHP. The RNC App uses this library to create a report file with the colections information.
